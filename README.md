@@ -226,15 +226,3 @@ All configuration is managed through environment variables (see `.env.example`).
 ```bash
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
-
-## 📝 License
-
-[Add your license here]
-
-## 🤝 Contributing
-
-[Add contribution guidelines here]
-
-## 📧 Support
-
-[Add support information here]
